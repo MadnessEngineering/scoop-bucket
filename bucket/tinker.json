@@ -1,0 +1,29 @@
+{
+    "version": "0.2.3",
+    "description": "Tinker, the browser agents drive. Rust + WebView2, with an MCP server and HTTP control API.",
+    "homepage": "https://github.com/MadnessEngineering/Tinker",
+    "license": "Unknown",
+    "notes": "Settings, session and screenshots live in %USERPROFILE%\\.tinker. WebView2 needs the Edge WebView2 Runtime, already on Windows 10 and 11.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MadnessEngineering/Tinker/releases/download/v0.2.3/Tinker-0.2.3-windows-x64.zip",
+            "hash": "cea525440de8209e42bf479f8ee2419861aa422ad3b8ff9b1fd7dd200fb62fad"
+        }
+    },
+    "bin": "tinker.exe",
+    "shortcuts": [
+        [
+            "tinker.exe",
+            "Tinker"
+        ]
+    ],
+    "persist": "tinker.exe.WebView2",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/MadnessEngineering/Tinker/releases/download/v$version/Tinker-$version-windows-x64.zip"
+            }
+        }
+    }
+}
